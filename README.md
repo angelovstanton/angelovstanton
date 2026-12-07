@@ -12,7 +12,7 @@ Open to consulting and workshops. [Send me a message on LinkedIn](https://www.li
   <a href="https://www.automatetheplanet.com/"><img src="assets/btn-website.png" alt="Website" height="38"></a>
   <a href="https://www.automatetheplanet.com/blog/"><img src="assets/btn-blog.png" alt="Blog" height="38"></a>
   <a href="https://www.linkedin.com/in/angelovstanton/"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="38"></a>
-  <a href="https://amazon.com/dp/B08XWR19N4"><img src="assets/btn-books.png" alt="Books" height="38"></a>
+  <a href="https://amazon.com/stores/Anton-Angelov/author/B085LQ8K2D"><img src="assets/btn-books.png" alt="Books" height="38"></a>
   <a href="https://doi.org/10.3390/app162211180"><img src="assets/btn-research.png" alt="Research" height="38"></a>
 </p>
 
