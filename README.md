@@ -16,7 +16,9 @@ Open to consulting and workshops. [Send me a message on LinkedIn](https://www.li
   <a href="https://doi.org/10.3390/app162211180"><img src="assets/btn-research.png" alt="Research" height="38"></a>
 </p>
 
-**Recognition:** QA of the Decade 2024 · QA of the Year Bulgaria 2018 · Top 100 most influential IT leaders in Bulgaria · Webit Changemakers 2025 & 2026 · Featured in Forbes Bulgaria · Code Project MVP and DZone Most Valuable Blogger
+**Recognition:** QA of the Decade 2024 · QA of the Year Bulgaria 2018 · Top 100 most influential IT leaders in Bulgaria · Webit Changemakers 2025 & 2026 · Code Project MVP and DZone Most Valuable Blogger
+
+**Press:** Forbes Bulgaria · [How Anton Angelov and Martin Kolev built a million-dollar business through free software](https://forbesbulgaria.com/2023/09/14/%d0%ba%d0%b0%d0%ba-%d0%b0%d0%bd%d1%82%d0%be%d0%bd-%d0%b0%d0%bd%d0%b3%d0%b5%d0%bb%d0%be%d0%b2-%d0%b8-%d0%bc%d0%b0%d1%80%d1%82%d0%b8%d0%bd-%d0%ba%d0%be%d0%bb%d0%b5%d0%b2-%d0%b8%d0%b7%d0%b3%d1%80%d0%b0/) 
 
 ### What I work on
 
